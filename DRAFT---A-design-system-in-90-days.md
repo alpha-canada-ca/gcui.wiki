@@ -1,3 +1,5 @@
+## Table of content
+Exploration on how we could apply Dan Mall methodology to build a design system in 3 months. At the moment, we seem to be at step 2.
 1. Assemble the North Star
 2. Assemble Design and Code Assets for Audit
 3. Create an Influence Map
