@@ -5,10 +5,10 @@ If you’d like to take a bigger role to bring a new component or pattern into t
 
 ### Find out:
 
-* about the [upcoming components and patterns](https://design-system.service.gov.uk/community/upcoming-components-patterns/) we’ve prioritised and chosen to work on
-* how to [propose a component or pattern](https://design-system.service.gov.uk/community/propose-a-component-or-pattern/)
-* how to [develop a component or pattern](https://design-system.service.gov.uk/community/develop-a-component-or-pattern/)
-* Learn how the [Design System working group](https://design-system.service.gov.uk/community/design-system-working-group/) reviews and approves components and patterns to confirm they meet the [contribution criteria](https://design-system.service.gov.uk/community/contribution-criteria/).
+* about the [upcoming components and patterns](https://github.com/alpha-canada-ca/gcui/projects) we’ve prioritised and chosen to work on
+* how to [propose a component or pattern](https://github.com/alpha-canada-ca/gcui/issues)
+* how to [develop a component or pattern](https://github.com/alpha-canada-ca/gcui/pulls)
+* Learn how the [Design System working group](https://github.com/alpha-canada-ca/gcui/discussions) reviews and approves components and patterns to confirm they meet the [contribution criteria](https://github.com/alpha-canada-ca/gcui/community/contribution-criteria.md/).
 
 
 ***
