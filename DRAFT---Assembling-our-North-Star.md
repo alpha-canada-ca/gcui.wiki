@@ -10,6 +10,7 @@ To create a north star for the Canada.ca Design System, you will follow these st
 - Accessibility and inclusivity (bilingualism)
 - Equity for writers, researchers, designers and developers
 - Evidence-based design
+- Transparency
 
 ## Our goals
 - Promoting trust and credibility in government.
