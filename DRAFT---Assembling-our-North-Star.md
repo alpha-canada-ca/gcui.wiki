@@ -24,7 +24,9 @@ To create a north star for the Canada.ca Design System, you will follow these st
 - Follow web standards over web trends
 
 ## Our vision
-This could be a statement or a set of guiding principles that describe the purpose and direction of the design system.
+The Government of Canada Design System is a set of guiding principles for designing and developing digital experiences for the public that are accessible, inclusive, and equitable for all users. We prioritize evidence-based design while being transparent, and strive to promote trust and credibility in government through our work. Our focus is on creating efficient and effective solutions that improve the user experience of government websites and applications, and we prioritize systems over goals, answers over information, great navigation over features, and web standards over web trends.
+
+We are committed to building a design system that reflects the diverse needs and experiences of all Canadians, and that supports the delivery of government services in a way that is accessible and inclusive to all.
 
 ## Our principles
 - **Modular content**: We want to use the Atomic Design methodology created by Brad Frost and design tokens brought forth by Jina Anne. We prefer to reuse small components rather than create dozens or even hundreds of unique patterns.
